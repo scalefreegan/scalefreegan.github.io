@@ -297,6 +297,11 @@ a.card:hover .card-title { color: var(--green-bright); }
 .card-arrow { color: var(--text-faint); font-size: 13px; }
 a.card:hover .card-arrow { color: var(--green); }
 .card p { margin: 0 0 12px; color: var(--text-dim); font-size: 14.5px; line-height: 1.55; }
+.card-featured { grid-column: 1 / -1; border-color: var(--amber); }
+a.card-featured:hover { border-color: var(--amber); }
+.card-featured .card-title { color: var(--amber); font-size: 1.15em; }
+.card-featured .card-cta { color: var(--amber); font-family: var(--mono); font-size: 13px; }
+.tag-live { color: var(--amber); border-color: var(--amber); }
 .tags { display: flex; flex-wrap: wrap; gap: 6px; }
 .tag {
   font-family: var(--mono);
